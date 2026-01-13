@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparatif Smartphones</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f172a, #1e293b);
+            color: white;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .phones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #111827;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2563eb;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin-bottom: 15px;
+        }
+
+        .pros {
+            color: #15803d;
+            font-size: 14px;
+        }
+
+        .cons {
+            color: #b91c1c;
+            font-size: 14px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-buy {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .btn-details {
+            background-color: #e5e7eb;
+            color: #111827;
+        }
+
+        .btn-buy:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-details:hover {
+            background-color: #d1d5db;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Comparatif Smartphones</h1>
+    <p>Trouvez le smartphone adapté à votre budget</p>
+</header>
+
+<div class="container">
+
+    <!-- HAUT DE GAMME -->
+    <h2>🔥 Haut de gamme</h2>
+    <div class="phones">
+        <div class="card">
+            <h3>iPhone Pro Max</h3>
+            <p class="price">≈ 1 300 €</p>
+            <ul>
+                <li>OLED 120 Hz</li>
+                <li>Performances extrêmes</li>
+                <li>Photo & vidéo pro</li>
+            </ul>
+            <p class="pros">✔ Qualité premium</p>
+            <p class="cons">✖ Prix élevé</p>
+            <div class="buttons">
+                <button class="btn btn-buy">Acheter</button>
+                <button class="btn btn-details">Voir détails</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MOYENNE GAMME -->
+    <h2>⚖️ Moyenne gamme</h2>
+    <div class="phones">
+        <div class="card">
+            <h3>Samsung Galaxy FE</h3>
+            <p class="price">≈ 700 €</p>
+            <ul>
+                <li>AMOLED fluide</li>
+                <li>Très bon équilibre</li>
+                <li>Photo 50 MP</li>
+            </ul>
+            <p class="pros">✔ Rapport qualité/prix</p>
+            <p class="cons">✖ Pas totalement premium</p>
+            <div class="buttons">
+                <button class="btn btn-buy">Acheter</button>
+                <button class="btn btn-details">Voir détails</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Google Pixel</h3>
+            <p class="price">≈ 550 €</p>
+            <ul>
+                <li>Android pur</li>
+                <li>Photo IA exceptionnelle</li>
+                <li>Mises à jour longues</li>
+            </ul>
+            <p class="pros">✔ Meilleure photo</p>
+            <p class="cons">✖ Autonomie moyenne</p>
+            <div class="buttons">
+                <button class="btn btn-buy">Acheter</button>
+                <button class="btn btn-details">Voir détails</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BASSE GAMME -->
+    <h2>💰 Basse gamme</h2>
+    <div class="phones">
+        <div class="card">
+            <h3>Samsung Galaxy A</h3>
+            <p class="price">≈ 200 €</p>
+            <ul>
+                <li>Grande batterie</li>
+                <li>Écran confortable</li>
+                <li>Usage quotidien</li>
+            </ul>
+            <p class="pros">✔ Prix accessible</p>
+            <p class="cons">✖ Performances limitées</p>
+            <div class="buttons">
+                <button class="btn btn-buy">Acheter</button>
+                <button class="btn btn-details">Voir détails</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 – Plateforme comparatif smartphones</p>
+</footer>
+
+</body>
+</html>
